@@ -43,3 +43,12 @@ a:hover {
 .overcare {
   background-color: #e3d8d0;
 }
+.story-image {
+  width: 100%;
+  max-width: 600px;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+  margin: 25px auto;
+  border-radius: 12px;
+}
